@@ -1,0 +1,190 @@
+ /* ===== ESTILOS GENERALES ===== */
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: #ffffff;
+}
+
+/* ===== ENCABEZADO ===== */
+header {
+    text-align: center;
+    margin-bottom: 20px;
+    animation: fadeInDown 1s ease-out;
+}
+
+h1 {
+    font-size: 2.8em;
+    font-weight: bold;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.3);
+    margin-bottom: 10px;
+    letter-spacing: 2px;
+}
+
+h3 {
+    font-size: 1.3em;
+    font-weight: 300;
+    color: #e0e7ff;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 0.95em;
+    color: #c7d2fe;
+    font-style: italic;
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.main-container {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1s ease-out;
+}
+
+/* ===== CANVAS p5.js ===== */
+#p5-container {
+    display: inline-block;
+    background: linear-gradient(145deg, #1a1a2e, #16213e);
+    border: 3px solid #a78bfa;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(167, 139, 250, 0.4);
+    margin-bottom: 20px;
+}
+
+/* ===== PANEL DE CONTROLES ===== */
+.controls-panel {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+/* ===== BOTONES ===== */
+button {
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#start-button {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+}
+
+#start-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.5);
+}
+
+#clear-button {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    color: white;
+}
+
+#clear-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(245, 87, 108, 0.5);
+}
+
+#mode-button {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    color: white;
+}
+
+#mode-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 242, 254, 0.5);
+}
+
+/* ===== INFORMACIÓN ===== */
+.info-box {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 20px;
+    text-align: center;
+    font-size: 0.9em;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.info-box strong {
+    color: #fbbf24;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== INDICADOR DE MODO ===== */
+.mode-indicator {
+    display: inline-block;
+    padding: 8px 16px;
+    background: rgba(251, 191, 36, 0.2);
+    border: 2px solid #fbbf24;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    font-size: 0.9em;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2em;
+    }
+    
+    h3 {
+        font-size: 1.1em;
+    }
+    
+    .main-container {
+        padding: 20px;
+    }
+    
+    button {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
